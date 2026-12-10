@@ -1,4 +1,4 @@
-//Exercise 1 of lesson 1//
+--Exercise 1 of lesson 1--
 
 SELECT Title FROM movies; 
 
@@ -11,7 +11,7 @@ SELECT Year,Title FROM movies;
 SELECT * FROM movies;
 
 
-//Exercise 2 of lesson 2//
+--Exercise 2 of lesson 2--
 SELECT * FROM movies
 WHERE Id = 6
 
@@ -24,7 +24,10 @@ WHERE Year NOT BETWEEN 2000 AND 2010
 SELECT * FROM movies
 WHERE id between 1 AND 5
 
-//Exercise 3 of lesson 3//
+
+
+
+--Exercise 3 of lesson 3--
 
 SELECT * FROM movies
 WHERE title LIKE "Toy Story%"
