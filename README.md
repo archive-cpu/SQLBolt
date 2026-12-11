@@ -12,6 +12,24 @@ Web Application to practice SQL
 <img width="952" height="419" alt="SQLBolt Lesson10" src="https://github.com/user-attachments/assets/19b45e0a-1f31-477c-ba45-1221839c1c8e" />
 <img width="937" height="439" alt="SQLBolt Lesson11" src="https://github.com/user-attachments/assets/5a66c2ef-8853-4416-a0ee-162234b5da6e" />
 <img width="953" height="440" alt="SQLBolt Lesson12" src="https://github.com/user-attachments/assets/bbd68659-45f4-47a3-868d-2d88728049d9" />
+<img width="943" height="435" alt="SQLBolt Lesson13" src="https://github.com/user-attachments/assets/fc1173be-bdc7-44d6-9ee3-83258c898b91" />
+
+<img width="946" height="436" alt="SQLBolt Lesson14" src="https://github.com/user-attachments/assets/1d9b24b3-6bdb-4ffd-8ed9-380939fedf09" />
+
+<img width="953" height="434" alt="SQLBolt Lesson15" 
+src="https://github.com/user-attachments/assets/6e7ff821-d476-4049-bc42-4dc37e422852" />
+
+<img width="937" height="436" alt="SQLBolt Lesson16" src="https://github.com/user-attachments/assets/aa3b6b56-0689-49e6-b465-9b87163ebffe" />
+
+
+<img width="922" height="408" alt="SQLBolt Lesson17" src="https://github.com/user-attachments/assets/8cf44605-0cf0-4c03-a2b9-0b0232ad20f3" />
+
+
+<img width="944" height="433" alt="SQLBolt Lesson18" src="https://github.com/user-attachments/assets/772cae04-3fc1-4253-a4b5-c13376972cdf" />
+
+
+
+
 
 
 
